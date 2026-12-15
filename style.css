@@ -16,6 +16,15 @@ h1 { font-size: clamp(34px, 5vw, 60px); line-height: 1.12; max-width: 850px; mar
 .about-page .intro { max-width: 900px; }
 .button { display: inline-block; margin: 16px 0 32px; padding: 13px 24px; background: #2563EB; color: white; border-radius: 6px; text-decoration: none; font-weight: bold; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 32px; }
+.event-search { max-width: 600px; margin-top: 28px; }
+.event-search label { display: block; font-weight: bold; margin-bottom: 6px; }
+.event-search-controls { display: flex; flex-wrap: wrap; gap: 10px; }
+.event-search input { flex: 1 1 260px; min-width: 0; padding: 11px 12px; border: 1px solid #9aabb5; border-radius: 6px; font: inherit; }
+.event-search button { padding: 10px 18px; border: 0; border-radius: 6px; background: #2563EB; color: white; font: inherit; font-weight: bold; cursor: pointer; }
+.event-search input:focus-visible, .event-search button:focus-visible { outline: 3px solid #e1a82b; outline-offset: 3px; }
+.event-search p { margin: 8px 0 0; }
+#event-no-results { margin-top: 12px; padding: 18px 22px; border-left: 4px solid #b42318; border-radius: 4px; background: #fff0ee; color: #8a1c13; font-weight: bold; }
+.grid article[hidden] { display: none; }
 article { background: white; border-top: 4px solid #2563EB; padding: 25px; border-radius: 6px; }
 article h2 { margin: 10px 0; font-size: 23px; }
 .meta { font-size: 14px; color: #2563EB; font-weight: bold; }

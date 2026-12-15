@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Etkinlikler | BPR101</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 <header><div class="brand">BPR101</div><nav aria-label="Ana menü"><a href="index.html">Ana Sayfa</a>
@@ -12,7 +13,16 @@
 <a href="hakkimizda.html">Hakkımızda</a></nav></header>
 <main><p class="eyebrow">BPR101 Öğrenci Topluluğu</p><h1>Etkinlik Takvimi</h1>
 <p class="intro">Mevcut etkinliklerimizi aşağıdaki kartlardan görüntüleyebilirsiniz. Etkinlikler hakkında detaylı bilgi almak için WhatsApp topluluğumuzdan bizlerle iletişime geçebilirsiniz.</p>
-<section class="grid" aria-label="Örnek etkinlikler">
+<div class="event-search">
+  <label for="event-search-input">Etkinlik başlığına göre ara</label>
+  <div class="event-search-controls">
+    <input id="event-search-input" type="search" autocomplete="off">
+    <button id="clear-event-search" type="button">Temizle</button>
+  </div>
+  <p id="event-result-count" aria-live="polite" aria-atomic="true"></p>
+  <p id="event-no-results" hidden>Aramanızla eşleşen etkinlik bulunamadı.</p>
+</div>
+<section class="grid" aria-label="Örnek etkinlikler" id="event-list">
 <article><p class="meta">21 ARALIK PAZARTESİ / 16.00</p><h2>Python Atölyesi</h2><p>Python'a Giriş Atölyesi</p><p>İçerik: Ekrana yazı yazdırma, değişken tanımlama, değişkenler, değişken türleri (int, str, bool, float)</p><p>Yer: Bilgisayar Laboratuvarı, Yunus Emre Dersliği, Ağdacı Kampüsü</p></article>
 <article><p class="meta">23 ARALIK ÇARŞAMBA / 16.15</p><h2>HTML & CSS Atölyesi</h2><p>HTML & CSS'e Giriş Atölyesi</p><p>İçerik: HTML iskeleti oluşturma, Temel HTML etiketleri, CSS dosyası eklemek, CSS ile arka plan rengi ve yazı renklerini değiştirmek, CSS ile basit düzenlemeler</p><p>Yer: Bilgisayar Laboratuvarı, Yunus Emre Dersliği, Ağdacı Kampüsü</p></article>
 <article><p class="meta">26 ARALIK CUMARTESİ / 14.00</p><h2>Yapay Zekâ & Prompt Atölyesi</h2><p>Etkili Prompt Yazımına Giriş Atölyesi</p><p>İçerik: Yapay zekâ araçlarının çalışma mantığı, doğru ve net prompt yazma teknikleri, kod açıklaması isteme, hata ayıklama ve proje araştırmalarında verimli kullanım</p><p>Yer: Bilgisayar Laboratuvarı, Yunus Emre Dersliği, Ağdacı Kampüsü</p></article>
@@ -20,6 +30,6 @@
 <article><p class="meta">5 OCAK SALI / 16.15</p><h2>C# ve Algoritma Atölyesi</h2><p>C# ile Algoritma Mantığına Giriş Atölyesi</p><p>İçerik: Akış diyagramları, konsol uygulamaları, karar yapıları (if-else, switch), döngüler (for, while) ve temel algoritma problemlerinin çözümü</p><p>Yer: Bilgisayar Laboratuvarı, Yunus Emre Dersliği, Ağdacı Kampüsü</p></article>
 <article><p class="meta">21 OCAK PERŞEMBE / 14.30</p><h2>Temel İngilizce Dersi</h2><p>Temel İngilizceye Giriş Oturumu</p><p>İçerik: Günlük konuşma kalıpları, yazılım ve teknoloji terimleri, İngilizce doküman okuma alışkanlığı ve basit cümle kurma pratikleri</p><p>Yer: Çevrim içi Buluşma</p></article>
 </section><p class="note">Bu site eğitim örneğidir. Gerçek kulüp duyurusu veya kayıt sistemi değildir.</p></main>
-<footer>BPR101 Topluluğu / Eğitim amaçlı örnek projedir.</footer>
+<footer>BPR101 Öğrenci Topluluğu / Eğitim amaçlı örnek projedir.</footer>
 </body>
 </html>
